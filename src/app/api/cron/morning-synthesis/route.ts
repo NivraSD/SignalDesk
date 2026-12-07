@@ -15,6 +15,7 @@ const CRON_SECRET = process.env.CRON_SECRET
 
 const SCHEDULED_ORG_IDS = [
   '888a79a0-fa6e-4125-8c97-74a0c3ae9fa7', // nivria
+  '3341ab60-fe5f-4c6e-99cf-07e730bde41b', // Israel Petroleum Company
 ]
 const TZ = 'America/New_York'
 const RUN_HOUR = 8

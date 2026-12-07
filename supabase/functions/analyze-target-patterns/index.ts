@@ -79,6 +79,7 @@ const SCOPED_ORG_IDS = [
   '85a0ec25-9090-43ea-822b-ebcaae69f806', // Humain
   '38199320-02eb-47c0-aa3b-4e403a461c8d', // AIccommodate (added 2026-10-23)
   '5ad3b250-d0c0-4c79-9080-5dfcf465877c', // Platter (added 2026-10-27)
+  '3341ab60-fe5f-4c6e-99cf-07e730bde41b', // Israel Petroleum Company (added 2026-12-07)
 ];
 
 interface AccumulatedContext {
